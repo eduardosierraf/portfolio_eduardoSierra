@@ -1,0 +1,30 @@
+# Dependencies
+node_modules
+
+# Build output
+dist
+.vite
+
+# Environment
+.env
+.env.local
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor / tooling
+.claude
+.vscode
+.idea
+
+# Private project material (PDFs, video, screenshots, drafts)
+context
+uploads
+SESSION_NOTES.md
+*.docx
+~$*
+
+# Temp
+*.tmp
