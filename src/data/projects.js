@@ -9,9 +9,8 @@ export const PROJECTS = [
     chips: ['Python', 'Blender API', 'Sentence-BERT', 'Mixamo', 'FBX'],
     year: '2026',
     bg: 'bg-neural',
-    thesis_url: '',
     demo_url: 'https://youtu.be/apmtYN3wwV4',
-    repo_url: '',
+    repo_url: 'https://github.com/eduardosierraf/ai_animator',
   },
   {
     slug: 'lsc-glove',
